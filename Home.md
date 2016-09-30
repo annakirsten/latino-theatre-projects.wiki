@@ -2,8 +2,8 @@
 
 **CLIENT**<br />
 Client: <br />
-&nbsp;&nbsp;&nbsp;Robert Harkins - [robert@latinotheatreprojects.org](mailto:robert@latinotheatreprojects.org)<br />
-&nbsp;&nbsp;&nbsp;Fernando Luna - [ferinseattle@hotmail.com](mailto:ferinseattle@hotmail.com)<br />
+&nbsp;&nbsp;&nbsp;Robert Harkins ([_robert@latinotheatreprojects.org_](mailto:robert@latinotheatreprojects.org))<br />
+&nbsp;&nbsp;&nbsp;Fernando Luna ([_ferinseattle@hotmail.com_](mailto:ferinseattle@hotmail.com))<br />
 Organization: Latino Theatre Projects<br />
 Website: [Latino Theatre Projects](http://www.latinotheatreprojects.org)
 
