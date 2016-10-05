@@ -3,7 +3,7 @@
 * [Client Staging Area](https://github.com/annakirsten/latino-theatre-projects/wiki)
 * [Development Staging Server](http://latinotheatreprojects.annaksabo.com/wordpress/)
 * [Project Proposal](https://docs.google.com/document/d/1_p_EJSPIpPqgPbnELsUbZuaHyUAVgSznJ5acRRams3s/edit?usp=sharing)
-* [Project Schedule](#)
+* [Project Schedule](https://github.com/annakirsten/latino-theatre-projects/wiki/Project-Schedule)
 * [Information Architecture](#)
 * [Wireframes](#)
 * [Visual Design](#)
