@@ -2,7 +2,7 @@
 * [Client Interview](https://docs.google.com/document/d/1O5afDqqlcIPwgaLwU3kjNjlonhOZVD2tUaI474iuRtI/edit?usp=sharing)
 * [Client Staging Area](https://github.com/annakirsten/latino-theatre-projects/wiki)
 * [Development Staging Server](http://latinotheatreprojects.annaksabo.com/wordpress/)
-* [Project Proposal](#)
+* [Project Proposal](https://docs.google.com/document/d/1_p_EJSPIpPqgPbnELsUbZuaHyUAVgSznJ5acRRams3s/edit?usp=sharing)
 * [Project Schedule](#)
 * [Information Architecture](#)
 * [Wireframes](#)
