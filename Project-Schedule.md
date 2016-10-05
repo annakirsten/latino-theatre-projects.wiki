@@ -4,7 +4,7 @@
 
 **10.7.16**
 * [Project Proposal](https://docs.google.com/document/d/1_p_EJSPIpPqgPbnELsUbZuaHyUAVgSznJ5acRRams3s/edit?usp=sharing)
-* Project Schedule
+* [Project Schedule](https://github.com/annakirsten/latino-theatre-projects/wiki/Project-Schedule)
 
 **10.13.16**
 * Development Staging Server
