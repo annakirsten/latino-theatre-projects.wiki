@@ -1,6 +1,6 @@
 **9.30.16**
 * [Client Interview](https://docs.google.com/document/d/1O5afDqqlcIPwgaLwU3kjNjlonhOZVD2tUaI474iuRtI/edit?usp=sharing)
-* [Development Staging Server](http://latinotheatreprojects.annaksabo.com/wordpress/)
+* [Development Staging Area](http://latinotheatreprojects.annaksabo.com/wordpress/)
 
 **10.7.16**
 * [Project Proposal](https://docs.google.com/document/d/1_p_EJSPIpPqgPbnELsUbZuaHyUAVgSznJ5acRRams3s/edit?usp=sharing)
@@ -8,7 +8,7 @@
 
 **10.13.16**
 * Development Staging Server
-* Information Architecture
+* [Information Architecture](https://drive.google.com/file/d/0B1Y0mF_XuLT_ZktzamtQaGFDTVk/view?usp=sharing)
 
 **10.28.16**
 * Wireframes
