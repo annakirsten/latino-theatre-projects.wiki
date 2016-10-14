@@ -7,7 +7,7 @@
 * [Project Schedule](https://github.com/annakirsten/latino-theatre-projects/wiki/Project-Schedule)
 
 **10.13.16**
-* Development Staging Server
+* [Development Staging Server](http://latinotheatreprojects.annaksabo.com/wordpress/)
 * [Information Architecture](https://drive.google.com/file/d/0B1Y0mF_XuLT_ZktzamtQaGFDTVk/view?usp=sharing)
 
 **10.28.16**
