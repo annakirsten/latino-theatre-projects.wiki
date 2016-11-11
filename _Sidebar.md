@@ -6,7 +6,7 @@
 * [Project Schedule](https://github.com/annakirsten/latino-theatre-projects/wiki/Project-Schedule)
 * [Information Architecture](https://drive.google.com/file/d/0B1Y0mF_XuLT_ZktzamtQaGFDTVk/view?usp=sharing)
 * [Wireframes](https://github.com/annakirsten/latino-theatre-projects/wiki/Wireframes)
-* [Visual Design](#)
+* [Visual Design](https://github.com/annakirsten/latino-theatre-projects/wiki/Visual-Designs)
 
 ### Hand-Offs
 * [Visual Design Specifications & Visual Assets](#)
