@@ -9,5 +9,5 @@
 * [Visual Design](https://github.com/annakirsten/latino-theatre-projects/wiki/Visual-Designs)
 
 ### Hand-Offs
-* [Visual Design Specifications & Visual Assets](#)
+* [Visual Design Specifications & Visual Assets](https://github.com/annakirsten/latino-theatre-projects/wiki/Visual-Design-Specifications-&-Visual-Assets)
 * [Final Website](#)
